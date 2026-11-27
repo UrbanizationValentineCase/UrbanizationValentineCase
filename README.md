@@ -55,7 +55,7 @@ $\color{#67596a}{``𝙄~𝙗𝙚𝙡𝙞𝙚𝙫𝙚~𝙩𝙝𝙖𝙩~𝙜𝙤�
 
 
 <h3 align="center"> $\color{#8350c4}{\textsf{ ✦ Comfort Characters !}}$
-<h5 align="left">$\color{#a0126e}{\textsf{LookOut3D, GroxMC, FroggyDudeMC, Twixxel ( MCYT ); Sebastian ( Pressure );}}$
+<h5 align="left">$\color{#a0126e}{\textsf{LookOut3D, GroxMC, FroggyDudeMC; Sebastian ( Pressure );}}$
 <h5 align="left">$\color{#a0126e}{\textsf{Cornelia, Sheepy, Dimitry ( Piggy ); Pierrot, Columbina ( The Freak Circus);}}$
 <h5 align="left">$\color{#a0126e}{\textsf{ Shelly, Vee, Ginger ( Dandy's World );}}$
 <h5 align="left">$\color{#a0126e}{\textsf{Foxy, Mangle, Funtime Foxy, LolBit, Roxanne Wolf ( FNAF )}}$
